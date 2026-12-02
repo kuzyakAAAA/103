@@ -8,6 +8,8 @@
 | Statista | Выплаты DevEx, число участников DevEx | 2021–2025 | unit_economics.md |
 | Документация Roblox (create.roblox.com) | Курс DevEx, условия Build, MCP | Актуально на 02.12.2026 | unit_economics.md, competitor_analysis.md |
 | Прогоны конвейера в пилоте | Токены, время, итоги проверки по каждому этапу | Пилот 07.12 — 20.12.2026 | mvp_scope.md (появятся в `raw/`) |
+| Модель юнит-экономики, версия 2 (`processed/roblox_factory_unit_economics.xlsx`) | Вводные, экономика игры, LTV, P&L, план на 12 месяцев, рынок и сверка с планом, решение по пилоту. Все коммерческие числа — допущения | На 02.12.2026 | unit_economics.md |
+| Модель, версия 1 (`processed/roblox_factory_unit_economics_v1.xlsx`) | Первая версия Кузьмина: 1 490 ₽ за прототип | На 02.12.2026 | история |
 | Интервью с создателями | Заметки по шаблону, без имён и контактов | Пилот | customer_journey_map.md |
 
 ## Структура
